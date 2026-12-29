@@ -1,0 +1,45 @@
+{
+  "name": "commerce-admin",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "description": "單品牌範本電商微服務 Demo — 商品與營運管理後台 (React + Vite + TypeScript + Tailwind v4 + shadcn/ui + TanStack Table)",
+  "scripts": {
+    "gen:api": "openapi-typescript ../commerce-docs-hub/specs/commerce-core.openapi.yaml -o src/api/schema.d.ts",
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 5173",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^7.0.40",
+    "@radix-ui/react-slot": "^1.5.6",
+    "@tanstack/react-query": "^5.109.0",
+    "@tanstack/react-table": "^8.21.3",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.96.0",
+    "openapi-fetch": "^0.17.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-hook-form": "^7.94.0",
+    "react-router": "^7.18.8",
+    "tailwind-merge": "^3.7.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "openapi-typescript": "^7.13.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}
