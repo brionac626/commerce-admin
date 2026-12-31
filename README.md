@@ -1,6 +1,6 @@
 # commerce-admin
 
-單品牌範本電商微服務 Demo 的 **商品與營運管理後台 MVP**（Repo 3 / 4）。
+單品牌範本電商微服務 Demo 的 **商品與營運管理後台 MVP**（Repo 3 / 5）。
 
 採用 **React 19 + Vite 8 + TypeScript + Tailwind CSS v4 + shadcn/ui + TanStack Table v8 + React Hook Form + Zod v4 + OpenAPI 型別產生客戶端**，透過 Nginx 同源反向代理連線至 `commerce-core` API，並支援 MinIO Presigned URL 圖片直傳與 Mock 支付退款狀態輪詢。
 
@@ -38,7 +38,7 @@ commerce-admin/
 
 - Node.js `22+`
 - pnpm `12+`
-- 運作中的 `commerce-backend`（`commerce-core :8080`、`payment-mock :8081`）與基礎設施（PostgreSQL、Redis、MinIO）
+- 運作中的 `commerce-backend`（`commerce-core :8080`）、獨立 [`payment-mock-service`](https://github.com/brionac626/payment-mock-service)（`:8081`，控制台 `http://localhost:8081/console`）與基礎設施（PostgreSQL、Redis、MinIO）
 
 ### 2. 安裝與啟動
 
